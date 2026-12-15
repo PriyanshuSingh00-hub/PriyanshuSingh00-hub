@@ -18,21 +18,17 @@
 
 ### Up close
 
-<a href="https://github.com/PriyanshuSingh00-hub/BoTneX"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=0&r=BoTneX&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=0&r=BoTneX&mode=dark&v=2026-11-11" width="49%" alt="BoTneX – AI Assistant Platform" />
-</picture></a>
-
-<a href="https://github.com/PriyanshuSingh00-hub/land-acquisition"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=1&r=land-acquisition&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=1&r=land-acquisition&mode=dark&v=2026-11-11" width="49%" alt="Prerna-LA – AI Powered Land Acquisition Intelligence" />
-</picture></a>
-
-<a href="https://github.com/PriyanshuSingh00-hub/InterVexa-Ai"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=2&r=InterVexa-Ai&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=2&r=InterVexa-Ai&mode=dark&v=2026-11-11" width="49%" alt="InterVexa AI – AI Powered Interview Platform" />
-</picture></a>
-
+<p align="center">
+  <a href="https://github.com/PriyanshuSingh00-hub/BoTneX">
+    <img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=0&r=BoTneX&mode=dark&v=2026-11-11" width="32%" alt="BoTneX – AI Assistant Platform" />
+  </a>
+  <a href="https://github.com/PriyanshuSingh00-hub/land-acquisition">
+    <img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=1&r=land-acquisition&mode=dark&v=2026-11-11" width="32%" alt="Prerna-LA – AI Land Acquisition Intelligence" />
+  </a>
+  <a href="https://github.com/PriyanshuSingh00-hub/InterVexa-Ai">
+    <img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=2&r=InterVexa-Ai&mode=dark&v=2026-11-11" width="32%" alt="InterVexa AI – Interview Platform" />
+  </a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=priyanshusingh00-hub&mode=light&v=2026-11-11" />
