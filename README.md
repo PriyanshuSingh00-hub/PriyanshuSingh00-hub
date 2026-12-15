@@ -1,103 +1,28 @@
-<img src="https://raw.githubusercontent.com/kautukkundan/Awesome-Profile-README-templates/master/assets/banner.gif"
-     width="100%" />
-
-<h1 align="center">Hey! 👋, I'm Priyanshu Singh.</h1>
-
-<h4 align="center">
-I'm a Computer Science enthusiast, passionate about Full Stack Development,
-problem solving, and exploring modern technologies like Cloud.
-and scalable web systems.Contributing to open source organization and 
-     solving their problems.
-</h4>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/PriyanshuSingh00-hub" target="_blank">
-    <img src="https://komarev.com/ghpvc/?username=PriyanshuSingh00-hub&label=Profile%20views&color=5e81ac&style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <a href="https://github.com/PriyanshuSingh00-hub?tab=followers" target="_blank">
-    <img src="https://img.shields.io/github/followers/PriyanshuSingh00-hub?style=for-the-badge&label=Followers&color=5e81ac&logo=github" />
-  </a>
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif"
-     alt="Coding GIF" width="40%" align="right" />
-
-<br />
-
-<h2 align="left">💫 About Me</h2>
-<br />
-<p>🌱 Continuously improving my programming and software engineering skills.</p>
-<p>🔭 Hands-on experience with Full Stack Development.</p>
-<p>💬 Comfortable with JavaScript, TypeScript, SQL.</p>
-<p>⚡ Interested in DevOps, Cloud Computing, AIML.</p>
-<p>👥 Open to collaboration and learning opportunities.</p>
-
-<br /><br />
-
-<h2 align="left">🧲 Connect with Me</h2>
-<br />
-<div align="left">
-  <a href="mailto:priyanshusingh00031@gmail.com">
-    <img width="55px" src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/priyanshu-singh-aa19a13a4/" target="_blank">
-    <img width="55px" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-</div>
-
-<br />
-
-<h2 align="center">📚 Languages & Tools I Have Worked With</h2>
-<br />
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,react,nextjs,tailwind,postman" /><br />
-  <img src="https://skillicons.dev/icons?i=bootstrap,html,css,vscode,github,ts" /><br />
-  <img src="https://skillicons.dev/icons?i=git,javascript,mysql,cpp,express,figma" />
-</div>
-
-<br />
-
-<h2 align="center">🌱 GitHub Stats</h2>
-<br />
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PriyanshuSingh00-hub&layout=compact&theme=tokyonight" width="354" />
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=PriyanshuSingh00-hub&show_icons=true&theme=tokyonight" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=PriyanshuSingh00-hub&theme=tokyonight" />
-</div>
-
-<br />
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PriyanshuSingh00-hub&theme=monokai&radius=10" />
-</p>
-
-<br />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=priyanshusingh00-hub"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=priyanshusingh00-hub&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205224425%3Fu%3D93301b1a91dd4140697eb0e896f586c254ce46ce%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=priyanshusingh00-hub&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205224425%3Fu%3D93301b1a91dd4140697eb0e896f586c254ce46ce%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Priyanshu Singh's projects" />
+</picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/PriyanshuSingh00-hub/PriyanshuSingh00-hub/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/PriyanshuSingh00-hub/PriyanshuSingh00-hub/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man Contribution Graph"
-       src="https://raw.githubusercontent.com/PriyanshuSingh00-hub/PriyanshuSingh00-hub/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=priyanshusingh00-hub&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=priyanshusingh00-hub&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
 </picture>
 
-<br />
+<a href="https://github.com/priyanshusingh00-hub">GitHub</a> · <a href="https://priyanshuweb.xyz">Website</a>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif"
-     width="100%" height="1" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=priyanshusingh00-hub&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=priyanshusingh00-hub&mode=dark&v=2026-11-11" width="100%" alt="About Priyanshu Singh: MERN Stack Developer | JavaScript Enthusiast · Passionate about building scalable, user-friendly web applications" />
+</picture>
 
-<p align="center">
-  ⚠️ This README is uniquely designed by <strong>Priyanshu Singh</strong>
-</p>
+### Up close
+
+<a href="https://alumni-management-system-frontend.onrender.com/"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=0&r=Alumni-Management-System&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=0&r=Alumni-Management-System&mode=dark&v=2026-11-11" width="49%" alt="Alumni-Management-System: " /></picture></a> <a href="https://portfolio-silk-ten-30.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=1&r=Portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=1&r=Portfolio&mode=dark&v=2026-11-11" width="49%" alt="Portfolio: Personal portfolio built with React, GSAP animations, and modern UI/UX." /></picture></a>
+<a href="https://inter-vexa-ai.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=2&r=InterVexa-Ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=2&r=InterVexa-Ai&mode=dark&v=2026-11-11" width="49%" alt="InterVexa-Ai: InterVexa AI is a full-stack AI-powered interview preparation platform that simulates real-world interviews and provides detailed performance feedback to help users improve their skills. " /></picture></a> <a href="https://airbnb-7vdj.onrender.com/listings"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=3&r=Airbnb&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=priyanshusingh00-hub&i=3&r=Airbnb&mode=dark&v=2026-11-11" width="49%" alt="Airbnb: Airbnb is a full-stack web application ,built to explore property listings,view detailed information, and manage accommodations seamlessly.The project focuses on real-world features such as dynamic listings,image handling,search functionality,and secure backend integration." /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=priyanshusingh00-hub&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=priyanshusingh00-hub&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=priyanshusingh00-hub">GitSkins</a></sub>
